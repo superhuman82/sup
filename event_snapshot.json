@@ -168,20 +168,6 @@
     "url": "https://www.eventernote.com/events/466976"
   },
   {
-    "date": "2026-05-09",
-    "title": "IDOL PALETTE Vol.67",
-    "venue": "SETi LIVE HALL",
-    "time": "15:00",
-    "url": "https://www.eventernote.com/events/477834"
-  },
-  {
-    "date": "2026-05-09",
-    "title": "안녕！ W.ダブルヴィー 単独ライブ",
-    "venue": "SETi LIVE HALL",
-    "time": "20:00",
-    "url": "https://www.eventernote.com/events/477847"
-  },
-  {
     "date": "2026-04-18",
     "title": "TOGENASHI TOGEARI Live in SEOUL \"Rinne no Kotowari\"",
     "venue": "YES24 LIVE HALL (旧 AX-Korea)",
@@ -371,13 +357,6 @@
     "url": "https://www.eventernote.com/events/442567"
   },
   {
-    "date": "2025-09-27",
-    "title": "AKARI KITO ASIA Fan Meeting Tour 2025 ソウル公演 1部",
-    "venue": "GABIN ART HALL",
-    "time": "13:30",
-    "url": "https://www.eventernote.com/events/428453"
-  },
-  {
     "date": "2025-09-25",
     "title": "MUSE in Yokohama",
     "venue": "Kアリーナ横浜",
@@ -467,13 +446,6 @@
     "venue": "幕張メッセ イベントホール",
     "time": "18:00",
     "url": "https://www.eventernote.com/events/397462"
-  },
-  {
-    "date": "2025-04-05",
-    "title": "《Say U Fan vol.7 伊達さゆり FAN MEETING》第2部",
-    "venue": "Spigen Hall",
-    "time": "17:00",
-    "url": "https://www.eventernote.com/events/418868"
   },
   {
     "date": "2025-02-23",
@@ -602,6 +574,13 @@
     "url": "https://www.eventernote.com/events/384118"
   },
   {
+    "date": "2024-11-30",
+    "title": "ASAKA LIVE in Seoul (supported by KOE) VIP限定サイン会",
+    "venue": "West Bridge Live Hall",
+    "time": "19:10",
+    "url": "https://www.eventernote.com/events/398215"
+  },
+  {
     "date": "2024-11-16",
     "title": "プリティーシリーズ Crossing Live 2024 昼の部",
     "venue": "パシフィコ横浜  国立大ホール",
@@ -679,18 +658,18 @@
     "url": "https://www.eventernote.com/events/384298"
   },
   {
-    "date": "2024-07-21",
-    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul기념 스마트폰 촬영회",
-    "venue": "アニメイトKOREA main store ホンデ",
-    "time": "17:00",
-    "url": "https://www.eventernote.com/events/397420"
-  },
-  {
     "date": "2024-07-20",
     "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul 2日目 2部",
     "venue": "CTS Art Hall",
     "time": "17:30",
     "url": "https://www.eventernote.com/events/377259"
+  },
+  {
+    "date": "2024-07-19",
+    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul 1日目",
+    "venue": "CTS Art Hall",
+    "time": "20:00",
+    "url": "https://www.eventernote.com/events/371199"
   },
   {
     "date": "2024-05-19",
@@ -733,6 +712,13 @@
     "venue": "KINTEX",
     "time": "17:30",
     "url": "https://www.eventernote.com/events/366889"
+  },
+  {
+    "date": "2024-02-17",
+    "title": "KIMCHIKURA Fes VOL.02 in ILLUSTAR 亜咲花特典会",
+    "venue": "KINTEX",
+    "time": "15:00",
+    "url": "https://www.eventernote.com/events/369638"
   },
   {
     "date": "2024-01-21",
@@ -827,6 +813,13 @@
   },
   {
     "date": "2023-10-07",
+    "title": "Pileアジアツアー2023 韓国公演 1日目 2部",
+    "venue": "ALIVE HALL",
+    "time": "18:00",
+    "url": "https://www.eventernote.com/events/352386"
+  },
+  {
+    "date": "2023-10-07",
     "title": "KIMCHIKURA with ILLUSTAR FES",
     "venue": "KINTEX",
     "time": "",
@@ -883,6 +876,13 @@
   },
   {
     "date": "2023-03-11",
+    "title": "『ワールドツアー上映「鬼滅の刃」上弦集結、そして刀鍛冶の里へ』6th ソウル 14:20回",
+    "venue": "CGV Yongsan I-Park Mall",
+    "time": "14:20",
+    "url": "https://www.eventernote.com/events/336043"
+  },
+  {
+    "date": "2023-03-11",
     "title": "『ワールドツアー上映「鬼滅の刃」上弦集結、そして刀鍛冶の里へ』6th ソウル 13:10回",
     "venue": "CGV Yongsan I-Park Mall",
     "time": "13:10",
@@ -936,12 +936,5 @@
     "venue": "中央大学 多摩キャンパス",
     "time": "13:00",
     "url": "https://www.eventernote.com/events/319069"
-  },
-  {
-    "date": "2022-12-03",
-    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
-    "venue": "KINTEX",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/324941"
   }
 ]
