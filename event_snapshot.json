@@ -168,20 +168,6 @@
     "url": "https://www.eventernote.com/events/466976"
   },
   {
-    "date": "2026-05-09",
-    "title": "IDOL PALETTE Vol.67",
-    "venue": "SETi LIVE HALL",
-    "time": "15:00",
-    "url": "https://www.eventernote.com/events/477834"
-  },
-  {
-    "date": "2026-05-09",
-    "title": "안녕！ W.ダブルヴィー 単独ライブ",
-    "venue": "SETi LIVE HALL",
-    "time": "20:00",
-    "url": "https://www.eventernote.com/events/477847"
-  },
-  {
     "date": "2026-04-18",
     "title": "TOGENASHI TOGEARI Live in SEOUL \"Rinne no Kotowari\"",
     "venue": "YES24 LIVE HALL (旧 AX-Korea)",
@@ -334,6 +320,13 @@
     "venue": "イルチアートホール(ILCHI ART HALL)",
     "time": "13:30",
     "url": "https://www.eventernote.com/events/444958"
+  },
+  {
+    "date": "2025-11-01",
+    "title": "Say U Fan vol.11 前田佳織里 FAN MEETING 第2部",
+    "venue": "イルチアートホール(ILCHI ART HALL)",
+    "time": "17:00",
+    "url": "https://www.eventernote.com/events/445187"
   },
   {
     "date": "2025-10-25",
@@ -679,6 +672,20 @@
     "url": "https://www.eventernote.com/events/384298"
   },
   {
+    "date": "2024-07-21",
+    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul기념 스마트폰 촬영회",
+    "venue": "アニメイトKOREA main store ホンデ",
+    "time": "17:00",
+    "url": "https://www.eventernote.com/events/397420"
+  },
+  {
+    "date": "2024-07-20",
+    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul 2日目 2部",
+    "venue": "CTS Art Hall",
+    "time": "17:30",
+    "url": "https://www.eventernote.com/events/377259"
+  },
+  {
     "date": "2024-07-19",
     "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul 1日目",
     "venue": "CTS Art Hall",
@@ -726,13 +733,6 @@
     "venue": "KINTEX",
     "time": "17:30",
     "url": "https://www.eventernote.com/events/366889"
-  },
-  {
-    "date": "2024-01-21",
-    "title": "Say U Fan vol.2 harmoe FAN MEETING 第1部",
-    "venue": "イルチアートホール(ILCHI ART HALL)",
-    "time": "13:00",
-    "url": "https://www.eventernote.com/events/363129"
   },
   {
     "date": "2024-01-21",
@@ -910,18 +910,18 @@
     "url": "https://www.eventernote.com/events/315589"
   },
   {
-    "date": "2022-12-04",
-    "title": "AGF KOREA 2022 「ラブライブ！虹ヶ咲学園スクールアイドル同好会」コラボカフェ一日店長イベント",
-    "venue": "KINTEX",
-    "time": "16:00",
-    "url": "https://www.eventernote.com/events/327160"
-  },
-  {
     "date": "2022-12-03",
     "title": "AGF KOREA 2022 day1",
     "venue": "KINTEX",
     "time": "10:00",
     "url": "https://www.eventernote.com/events/315588"
+  },
+  {
+    "date": "2022-12-03",
+    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
+    "venue": "KINTEX",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/324941"
   },
   {
     "date": "2022-12-03",
@@ -936,12 +936,5 @@
     "venue": "中央大学 多摩キャンパス",
     "time": "13:00",
     "url": "https://www.eventernote.com/events/319069"
-  },
-  {
-    "date": "2022-12-03",
-    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
-    "venue": "KINTEX",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/324941"
   }
 ]
