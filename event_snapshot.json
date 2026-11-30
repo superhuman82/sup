@@ -183,13 +183,6 @@
   },
   {
     "date": "2026-05-09",
-    "title": "IDOL PALETTE Vol.67",
-    "venue": "SETi LIVE HALL",
-    "time": "15:00",
-    "url": "https://www.eventernote.com/events/477834"
-  },
-  {
-    "date": "2026-05-09",
     "title": "안녕！ W.ダブルヴィー 単独ライブ",
     "venue": "SETi LIVE HALL",
     "time": "20:00",
@@ -292,13 +285,6 @@
     "venue": "KINTEX",
     "time": "11:45",
     "url": "https://www.eventernote.com/events/448864"
-  },
-  {
-    "date": "2025-12-06",
-    "title": "Anime X Game Festival 2025 DAY2 BLUE STAGE 『BanG Dream! 10周年記念 スペシャルトークステージ』",
-    "venue": "KINTEX",
-    "time": "14:15",
-    "url": "https://www.eventernote.com/events/448883"
   },
   {
     "date": "2025-11-24",
@@ -532,6 +518,13 @@
     "url": "https://www.eventernote.com/events/412590"
   },
   {
+    "date": "2025-02-09",
+    "title": "PROJECT iM@S 「vα-liv」 Special Stage in ILLUSTAR",
+    "venue": "KINTEX",
+    "time": "14:30",
+    "url": "https://www.eventernote.com/events/413853"
+  },
+  {
     "date": "2025-01-26",
     "title": "KIMCHIKURA×ANIRAVE KIMCHIKURA VOL.12",
     "venue": "HYUNDAI CARD UNDERSTAGE",
@@ -609,18 +602,18 @@
     "url": "https://www.eventernote.com/events/384118"
   },
   {
-    "date": "2024-11-16",
-    "title": "プリティーシリーズ Crossing Live 2024 昼の部",
-    "venue": "パシフィコ横浜  国立大ホール",
-    "time": "13:00",
-    "url": "https://www.eventernote.com/events/389777"
-  },
-  {
     "date": "2024-11-30",
     "title": "ASAKA LIVE in Seoul (supported by KOE) VIP限定サイン会",
     "venue": "West Bridge Live Hall",
     "time": "19:10",
     "url": "https://www.eventernote.com/events/398215"
+  },
+  {
+    "date": "2024-11-16",
+    "title": "プリティーシリーズ Crossing Live 2024 昼の部",
+    "venue": "パシフィコ横浜  国立大ホール",
+    "time": "13:00",
+    "url": "https://www.eventernote.com/events/389777"
   },
   {
     "date": "2024-11-16",
@@ -691,6 +684,13 @@
     "venue": "横浜LANDMARK HALL(横浜ランドマークホール)",
     "time": "15:30",
     "url": "https://www.eventernote.com/events/384298"
+  },
+  {
+    "date": "2024-07-21",
+    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul기념 스마트폰 촬영회",
+    "venue": "アニメイトKOREA main store ホンデ",
+    "time": "17:00",
+    "url": "https://www.eventernote.com/events/397420"
   },
   {
     "date": "2024-07-20",
@@ -953,6 +953,13 @@
   },
   {
     "date": "2022-12-03",
+    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
+    "venue": "KINTEX",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/324941"
+  },
+  {
+    "date": "2022-12-03",
     "title": "AGF KOREA 2022 「ラブライブ！虹ヶ咲学園スクールアイドル同好会」ステージ",
     "venue": "KINTEX",
     "time": "12:45",
@@ -964,12 +971,5 @@
     "venue": "中央大学 多摩キャンパス",
     "time": "13:00",
     "url": "https://www.eventernote.com/events/319069"
-  },
-  {
-    "date": "2022-12-03",
-    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
-    "venue": "KINTEX",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/324941"
   }
 ]
