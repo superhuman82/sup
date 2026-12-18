@@ -183,13 +183,6 @@
   },
   {
     "date": "2026-05-09",
-    "title": "IDOL PALETTE Vol.67",
-    "venue": "SETi LIVE HALL",
-    "time": "15:00",
-    "url": "https://www.eventernote.com/events/477834"
-  },
-  {
-    "date": "2026-05-09",
     "title": "안녕！ W.ダブルヴィー 単独ライブ",
     "venue": "SETi LIVE HALL",
     "time": "20:00",
@@ -260,6 +253,13 @@
   },
   {
     "date": "2025-12-07",
+    "title": "Anime X Game Festival 2025 DAY3",
+    "venue": "KINTEX",
+    "time": "09:30",
+    "url": "https://www.eventernote.com/events/435492"
+  },
+  {
+    "date": "2025-12-07",
     "title": "Anime X Game Festival 2025 DAY3 RED STAGE 『勇者刑に処す 懲罰勇者9004隊刑務記録』",
     "venue": "KINTEX",
     "time": "15:30",
@@ -285,13 +285,6 @@
     "venue": "KINTEX",
     "time": "11:45",
     "url": "https://www.eventernote.com/events/448864"
-  },
-  {
-    "date": "2025-12-06",
-    "title": "Anime X Game Festival 2025 DAY2 BLUE STAGE 『BanG Dream! 10周年記念 スペシャルトークステージ』",
-    "venue": "KINTEX",
-    "time": "14:15",
-    "url": "https://www.eventernote.com/events/448883"
   },
   {
     "date": "2025-11-24",
@@ -378,13 +371,6 @@
     "url": "https://www.eventernote.com/events/442567"
   },
   {
-    "date": "2025-09-27",
-    "title": "AKARI KITO ASIA Fan Meeting Tour 2025 ソウル公演 1部",
-    "venue": "GABIN ART HALL",
-    "time": "13:30",
-    "url": "https://www.eventernote.com/events/428453"
-  },
-  {
     "date": "2025-09-25",
     "title": "MUSE in Yokohama",
     "venue": "Kアリーナ横浜",
@@ -418,13 +404,6 @@
     "venue": "Niterra日本特殊陶業市民会館 ビレッジホール(名古屋市民会館 中ホール)",
     "time": "17:35",
     "url": "https://www.eventernote.com/events/399264"
-  },
-  {
-    "date": "2025-06-22",
-    "title": "「まって、ムリ！Fes 〜 二次通 from 夜な夜なプロジェクト〜」公開収録 Vol.2【2回目公演】",
-    "venue": "浜離宮朝日ホール 小ホール",
-    "time": "18:00",
-    "url": "https://www.eventernote.com/events/424016"
   },
   {
     "date": "2025-06-21",
@@ -602,18 +581,18 @@
     "url": "https://www.eventernote.com/events/384118"
   },
   {
-    "date": "2024-11-30",
-    "title": "ASAKA LIVE in Seoul (supported by KOE) VIP限定サイン会",
-    "venue": "West Bridge Live Hall",
-    "time": "19:10",
-    "url": "https://www.eventernote.com/events/398215"
-  },
-  {
     "date": "2024-11-16",
     "title": "プリティーシリーズ Crossing Live 2024 昼の部",
     "venue": "パシフィコ横浜  国立大ホール",
     "time": "13:00",
     "url": "https://www.eventernote.com/events/389777"
+  },
+  {
+    "date": "2024-11-30",
+    "title": "ASAKA LIVE in Seoul (supported by KOE) VIP限定サイン会",
+    "venue": "West Bridge Live Hall",
+    "time": "19:10",
+    "url": "https://www.eventernote.com/events/398215"
   },
   {
     "date": "2024-11-16",
@@ -684,13 +663,6 @@
     "venue": "横浜LANDMARK HALL(横浜ランドマークホール)",
     "time": "15:30",
     "url": "https://www.eventernote.com/events/384298"
-  },
-  {
-    "date": "2024-07-21",
-    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul기념 스마트폰 촬영회",
-    "venue": "アニメイトKOREA main store ホンデ",
-    "time": "17:00",
-    "url": "https://www.eventernote.com/events/397420"
   },
   {
     "date": "2024-07-20",
@@ -819,6 +791,13 @@
     "url": "https://www.eventernote.com/events/346188"
   },
   {
+    "date": "2023-12-02",
+    "title": "AGF KOREA 2023 day1",
+    "venue": "KINTEX",
+    "time": "10:00",
+    "url": "https://www.eventernote.com/events/346187"
+  },
+  {
     "date": "2023-11-12",
     "title": "Liyuu Fanmeeting in Seoul 2023 「안녕 Seoul！」1部",
     "venue": "White Wave Art center (White Hall)",
@@ -834,6 +813,13 @@
   },
   {
     "date": "2023-10-07",
+    "title": "Pileアジアツアー2023 韓国公演 1日目 1部",
+    "venue": "ALIVE HALL",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/349686"
+  },
+  {
+    "date": "2023-10-07",
     "title": "KIMCHIKURA with ILLUSTAR FES",
     "venue": "KINTEX",
     "time": "",
@@ -845,6 +831,13 @@
     "venue": "繊維センターイベントホール",
     "time": "16:30",
     "url": "https://www.eventernote.com/events/351263"
+  },
+  {
+    "date": "2023-09-02",
+    "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 NEXT SKY 特別上映会 1回目",
+    "venue": "MEGABOX COEX",
+    "time": "11:00",
+    "url": "https://www.eventernote.com/events/351793"
   },
   {
     "date": "2023-09-02",
@@ -943,12 +936,5 @@
     "venue": "中央大学 多摩キャンパス",
     "time": "13:00",
     "url": "https://www.eventernote.com/events/319069"
-  },
-  {
-    "date": "2022-12-03",
-    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
-    "venue": "KINTEX",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/324941"
   }
 ]
