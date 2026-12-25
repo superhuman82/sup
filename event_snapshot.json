@@ -182,20 +182,6 @@
     "url": "https://www.eventernote.com/events/466976"
   },
   {
-    "date": "2026-05-09",
-    "title": "IDOL PALETTE Vol.67",
-    "venue": "SETi LIVE HALL",
-    "time": "15:00",
-    "url": "https://www.eventernote.com/events/477834"
-  },
-  {
-    "date": "2026-05-09",
-    "title": "안녕！ W.ダブルヴィー 単独ライブ",
-    "venue": "SETi LIVE HALL",
-    "time": "20:00",
-    "url": "https://www.eventernote.com/events/477847"
-  },
-  {
     "date": "2026-04-18",
     "title": "TOGENASHI TOGEARI Live in SEOUL \"Rinne no Kotowari\"",
     "venue": "YES24 LIVE HALL (旧 AX-Korea)",
@@ -257,13 +243,6 @@
     "venue": "KINTEX",
     "time": "16:45",
     "url": "https://www.eventernote.com/events/448885"
-  },
-  {
-    "date": "2025-12-07",
-    "title": "Anime X Game Festival 2025 DAY3",
-    "venue": "KINTEX",
-    "time": "09:30",
-    "url": "https://www.eventernote.com/events/435492"
   },
   {
     "date": "2025-12-07",
@@ -833,13 +812,6 @@
     "url": "https://www.eventernote.com/events/346188"
   },
   {
-    "date": "2023-12-02",
-    "title": "AGF KOREA 2023 day1",
-    "venue": "KINTEX",
-    "time": "10:00",
-    "url": "https://www.eventernote.com/events/346187"
-  },
-  {
     "date": "2023-11-12",
     "title": "Liyuu Fanmeeting in Seoul 2023 「안녕 Seoul！」1部",
     "venue": "White Wave Art center (White Hall)",
@@ -852,6 +824,13 @@
     "venue": "ALIVE HALL",
     "time": "14:00",
     "url": "https://www.eventernote.com/events/349687"
+  },
+  {
+    "date": "2023-10-07",
+    "title": "Pileアジアツアー2023 韓国公演 1日目 1部",
+    "venue": "ALIVE HALL",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/349686"
   },
   {
     "date": "2023-10-07",
@@ -932,13 +911,6 @@
   },
   {
     "date": "2022-12-04",
-    "title": "AGF KOREA 2022 「バンドリ！ ガールズバンドパーティ！」ステージ",
-    "venue": "KINTEX",
-    "time": "12:45",
-    "url": "https://www.eventernote.com/events/325183"
-  },
-  {
-    "date": "2022-12-04",
     "title": "AGF KOREA 2022 day2",
     "venue": "KINTEX",
     "time": "10:00",
@@ -960,13 +932,6 @@
   },
   {
     "date": "2022-12-03",
-    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
-    "venue": "KINTEX",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/324941"
-  },
-  {
-    "date": "2022-12-03",
     "title": "AGF KOREA 2022 「ラブライブ！虹ヶ咲学園スクールアイドル同好会」ステージ",
     "venue": "KINTEX",
     "time": "12:45",
@@ -978,5 +943,12 @@
     "venue": "中央大学 多摩キャンパス",
     "time": "13:00",
     "url": "https://www.eventernote.com/events/319069"
+  },
+  {
+    "date": "2022-12-03",
+    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
+    "venue": "KINTEX",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/324941"
   }
 ]
