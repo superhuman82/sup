@@ -182,20 +182,6 @@
     "url": "https://www.eventernote.com/events/466976"
   },
   {
-    "date": "2026-05-09",
-    "title": "IDOL PALETTE Vol.67",
-    "venue": "SETi LIVE HALL",
-    "time": "15:00",
-    "url": "https://www.eventernote.com/events/477834"
-  },
-  {
-    "date": "2026-05-09",
-    "title": "안녕！ W.ダブルヴィー 単独ライブ",
-    "venue": "SETi LIVE HALL",
-    "time": "20:00",
-    "url": "https://www.eventernote.com/events/477847"
-  },
-  {
     "date": "2026-04-18",
     "title": "TOGENASHI TOGEARI Live in SEOUL \"Rinne no Kotowari\"",
     "venue": "YES24 LIVE HALL (旧 AX-Korea)",
@@ -343,13 +329,6 @@
     "url": "https://www.eventernote.com/events/444958"
   },
   {
-    "date": "2025-11-01",
-    "title": "Say U Fan vol.11 前田佳織里 FAN MEETING 第2部",
-    "venue": "イルチアートホール(ILCHI ART HALL)",
-    "time": "17:00",
-    "url": "https://www.eventernote.com/events/445187"
-  },
-  {
     "date": "2025-10-25",
     "title": "TRAVIS SCOTT - CIRCUS MAXIMUS in Korea",
     "venue": "高陽総合運動場(Goyang Stadium)",
@@ -425,13 +404,6 @@
     "venue": "浜離宮朝日ホール 小ホール",
     "time": "18:00",
     "url": "https://www.eventernote.com/events/424016"
-  },
-  {
-    "date": "2025-06-21",
-    "title": "i☆Ris 5thアルバム「ViVa i☆DOL」発売記念リリースイベント ＜東京イベント＞（2部）",
-    "venue": "アニメイト池袋本店 9F animate hall BLACK",
-    "time": "15:30",
-    "url": "https://www.eventernote.com/events/425957"
   },
   {
     "date": "2025-06-21",
@@ -533,13 +505,6 @@
   },
   {
     "date": "2025-01-11",
-    "title": "Say U Fan vol.6 久保田未夢 FAN MEETING 第1部",
-    "venue": "Spigen Hall",
-    "time": "13:30",
-    "url": "https://www.eventernote.com/events/400828"
-  },
-  {
-    "date": "2025-01-11",
     "title": "Say U Fan vol.6 久保田未夢 FAN MEETING 第2部",
     "venue": "Spigen Hall",
     "time": "17:00",
@@ -602,13 +567,6 @@
     "url": "https://www.eventernote.com/events/384118"
   },
   {
-    "date": "2024-11-16",
-    "title": "プリティーシリーズ Crossing Live 2024 昼の部",
-    "venue": "パシフィコ横浜  国立大ホール",
-    "time": "13:00",
-    "url": "https://www.eventernote.com/events/389777"
-  },
-  {
     "date": "2024-11-30",
     "title": "ASAKA LIVE in Seoul (supported by KOE) VIP限定サイン会",
     "venue": "West Bridge Live Hall",
@@ -617,17 +575,17 @@
   },
   {
     "date": "2024-11-16",
+    "title": "プリティーシリーズ Crossing Live 2024 昼の部",
+    "venue": "パシフィコ横浜  国立大ホール",
+    "time": "13:00",
+    "url": "https://www.eventernote.com/events/389777"
+  },
+  {
+    "date": "2024-11-16",
     "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 3rd Live Tour TRY TRI UNITY!!! with みらくらぱーく！ ＜夜公演＞",
     "venue": "TACHIKAWA STAGE GARDEN",
     "time": "19:00",
     "url": "https://www.eventernote.com/events/383508"
-  },
-  {
-    "date": "2024-11-14",
-    "title": "「まって、ムリ！Fes　〜二次通 from 夜な夜なプロジェクト〜」公開収録 1回目",
-    "venue": "全電通労働会館 多目的ホール",
-    "time": "15:30",
-    "url": "https://www.eventernote.com/events/392673"
   },
   {
     "date": "2024-11-14",
@@ -684,13 +642,6 @@
     "venue": "横浜LANDMARK HALL(横浜ランドマークホール)",
     "time": "15:30",
     "url": "https://www.eventernote.com/events/384298"
-  },
-  {
-    "date": "2024-07-19",
-    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul 1日目",
-    "venue": "CTS Art Hall",
-    "time": "20:00",
-    "url": "https://www.eventernote.com/events/371199"
   },
   {
     "date": "2024-05-19",
@@ -812,18 +763,18 @@
     "url": "https://www.eventernote.com/events/346187"
   },
   {
-    "date": "2023-11-12",
-    "title": "Liyuu Fanmeeting in Seoul 2023 「안녕 Seoul！」1部",
-    "venue": "White Wave Art center (White Hall)",
-    "time": "14:30",
-    "url": "https://www.eventernote.com/events/357149"
-  },
-  {
     "date": "2023-10-08",
     "title": "Pileアジアツアー2023 韓国公演 2日目 1部",
     "venue": "ALIVE HALL",
     "time": "14:00",
     "url": "https://www.eventernote.com/events/349687"
+  },
+  {
+    "date": "2023-10-07",
+    "title": "Pileアジアツアー2023 韓国公演 1日目 1部",
+    "venue": "ALIVE HALL",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/349686"
   },
   {
     "date": "2023-10-07",
@@ -838,6 +789,20 @@
     "venue": "繊維センターイベントホール",
     "time": "16:30",
     "url": "https://www.eventernote.com/events/351263"
+  },
+  {
+    "date": "2023-09-02",
+    "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 NEXT SKY 特別上映会 1回目",
+    "venue": "MEGABOX COEX",
+    "time": "11:00",
+    "url": "https://www.eventernote.com/events/351793"
+  },
+  {
+    "date": "2023-09-02",
+    "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 NEXT SKY 特別上映会 2回目",
+    "venue": "MEGABOX COEX",
+    "time": "13:00",
+    "url": "https://www.eventernote.com/events/351794"
   },
   {
     "date": "2023-05-13",
@@ -859,6 +824,20 @@
     "venue": "ベルサール秋葉原",
     "time": "15:00",
     "url": "https://www.eventernote.com/events/332440"
+  },
+  {
+    "date": "2023-03-18",
+    "title": "『ガルパ6周年記念ファンフェスタ in 秋葉原』6周年記念みんなでガルパプレイ！ステージ",
+    "venue": "ベルサール秋葉原",
+    "time": "17:00",
+    "url": "https://www.eventernote.com/events/332444"
+  },
+  {
+    "date": "2023-03-11",
+    "title": "『ワールドツアー上映「鬼滅の刃」上弦集結、そして刀鍛冶の里へ』6th ソウル 14:20回",
+    "venue": "CGV Yongsan I-Park Mall",
+    "time": "14:20",
+    "url": "https://www.eventernote.com/events/336043"
   },
   {
     "date": "2023-03-11",
@@ -887,13 +866,6 @@
     "venue": "KINTEX",
     "time": "10:00",
     "url": "https://www.eventernote.com/events/315589"
-  },
-  {
-    "date": "2022-12-04",
-    "title": "AGF KOREA 2022 「ラブライブ！虹ヶ咲学園スクールアイドル同好会」コラボカフェ一日店長イベント",
-    "venue": "KINTEX",
-    "time": "16:00",
-    "url": "https://www.eventernote.com/events/327160"
   },
   {
     "date": "2022-12-03",
