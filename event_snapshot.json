@@ -266,13 +266,6 @@
     "url": "https://www.eventernote.com/events/435492"
   },
   {
-    "date": "2025-12-07",
-    "title": "Anime X Game Festival 2025 DAY3 RED STAGE 『勇者刑に処す 懲罰勇者9004隊刑務記録』",
-    "venue": "KINTEX",
-    "time": "15:30",
-    "url": "https://www.eventernote.com/events/448875"
-  },
-  {
     "date": "2025-12-06",
     "title": "Anime X Game Festival 2025 DAY2 BLUE STAGE 『DJ Kazu』",
     "venue": "KINTEX",
@@ -292,13 +285,6 @@
     "venue": "KINTEX",
     "time": "11:45",
     "url": "https://www.eventernote.com/events/448864"
-  },
-  {
-    "date": "2025-12-06",
-    "title": "Anime X Game Festival 2025 DAY2 BLUE STAGE 『BanG Dream! 10周年記念 スペシャルトークステージ』",
-    "venue": "KINTEX",
-    "time": "14:15",
-    "url": "https://www.eventernote.com/events/448883"
   },
   {
     "date": "2025-11-24",
@@ -355,13 +341,6 @@
     "venue": "イルチアートホール(ILCHI ART HALL)",
     "time": "17:00",
     "url": "https://www.eventernote.com/events/445187"
-  },
-  {
-    "date": "2025-10-25",
-    "title": "TRAVIS SCOTT - CIRCUS MAXIMUS in Korea",
-    "venue": "高陽総合運動場(Goyang Stadium)",
-    "time": "22:00",
-    "url": "https://www.eventernote.com/events/464521"
   },
   {
     "date": "2025-10-18",
@@ -575,13 +554,6 @@
   },
   {
     "date": "2024-12-08",
-    "title": "Anime X Game Festival 2024 DAY2 DJ Kazu Booth DJ Performance Show 17:20",
-    "venue": "KINTEX",
-    "time": "17:20",
-    "url": "https://www.eventernote.com/events/402915"
-  },
-  {
-    "date": "2024-12-08",
     "title": "Anime X Game Festival 2024 DAY2",
     "venue": "KINTEX",
     "time": "09:30",
@@ -609,18 +581,18 @@
     "url": "https://www.eventernote.com/events/384118"
   },
   {
-    "date": "2024-11-16",
-    "title": "プリティーシリーズ Crossing Live 2024 昼の部",
-    "venue": "パシフィコ横浜  国立大ホール",
-    "time": "13:00",
-    "url": "https://www.eventernote.com/events/389777"
-  },
-  {
     "date": "2024-11-30",
     "title": "ASAKA LIVE in Seoul (supported by KOE) VIP限定サイン会",
     "venue": "West Bridge Live Hall",
     "time": "19:10",
     "url": "https://www.eventernote.com/events/398215"
+  },
+  {
+    "date": "2024-11-16",
+    "title": "プリティーシリーズ Crossing Live 2024 昼の部",
+    "venue": "パシフィコ横浜  国立大ホール",
+    "time": "13:00",
+    "url": "https://www.eventernote.com/events/389777"
   },
   {
     "date": "2024-11-16",
@@ -691,6 +663,13 @@
     "venue": "横浜LANDMARK HALL(横浜ランドマークホール)",
     "time": "15:30",
     "url": "https://www.eventernote.com/events/384298"
+  },
+  {
+    "date": "2024-07-21",
+    "title": "Love Live! TV Animation 10th Anniversary Overseas Events in Seoul기념 스마트폰 촬영회",
+    "venue": "アニメイトKOREA main store ホンデ",
+    "time": "17:00",
+    "url": "https://www.eventernote.com/events/397420"
   },
   {
     "date": "2024-07-20",
@@ -777,13 +756,6 @@
     "url": "https://www.eventernote.com/events/342171"
   },
   {
-    "date": "2024-01-11",
-    "title": "渋谷クロスFM『SHIBUYA CULTURE DESIGN STUDIO』公開生放送 2024/01/11",
-    "venue": "渋谷クロスFM(Shibuya Cross-FM)",
-    "time": "13:00",
-    "url": "https://www.eventernote.com/events/366210"
-  },
-  {
     "date": "2023-12-24",
     "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 6th Live! I love You ⇆ You love Me ＜愛知公演＞ DAY2",
     "venue": "Aichi Sky Expo(愛知県国際展示場)",
@@ -805,13 +777,6 @@
     "url": "https://www.eventernote.com/events/353368"
   },
   {
-    "date": "2023-12-17",
-    "title": "Vket2023リアルinシブハラ 声優さんとG1レースを楽しもう！Vketリアル出張特別版",
-    "venue": "渋谷サクラステージ BLOOM GATE",
-    "time": "15:00",
-    "url": "https://www.eventernote.com/events/363190"
-  },
-  {
     "date": "2023-12-03",
     "title": "AGF KOREA 2023 day2",
     "venue": "KINTEX",
@@ -819,11 +784,11 @@
     "url": "https://www.eventernote.com/events/346188"
   },
   {
-    "date": "2023-12-02",
-    "title": "AGF KOREA 2023 day1",
-    "venue": "KINTEX",
-    "time": "10:00",
-    "url": "https://www.eventernote.com/events/346187"
+    "date": "2023-12-17",
+    "title": "Vket2023リアルinシブハラ 声優さんとG1レースを楽しもう！Vketリアル出張特別版",
+    "venue": "渋谷サクラステージ BLOOM GATE",
+    "time": "15:00",
+    "url": "https://www.eventernote.com/events/363190"
   },
   {
     "date": "2023-11-12",
@@ -838,6 +803,20 @@
     "venue": "ALIVE HALL",
     "time": "14:00",
     "url": "https://www.eventernote.com/events/349687"
+  },
+  {
+    "date": "2023-10-07",
+    "title": "Pileアジアツアー2023 韓国公演 1日目 1部",
+    "venue": "ALIVE HALL",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/349686"
+  },
+  {
+    "date": "2023-10-07",
+    "title": "Pileアジアツアー2023 韓国公演 1日目 2部",
+    "venue": "ALIVE HALL",
+    "time": "18:00",
+    "url": "https://www.eventernote.com/events/352386"
   },
   {
     "date": "2023-10-07",
