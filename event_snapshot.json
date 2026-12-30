@@ -91,13 +91,6 @@
     "url": "https://www.eventernote.com/events/464371"
   },
   {
-    "date": "2026-11-07",
-    "title": "ILLUSTAR WEEK Vol.1 夢限大みゅーたいぷ トークショーとサイン会 DAY 1",
-    "venue": "",
-    "time": "",
-    "url": "https://www.eventernote.com/events/497515"
-  },
-  {
     "date": "2026-10-17",
     "title": "LANDING ACTION WONDER FLIGHT : FLT 002 SAGARA MAYU  FAN MEETING 1部",
     "venue": "연남스페이스(延南スペース)",
@@ -217,13 +210,6 @@
     "url": "https://www.eventernote.com/events/462120"
   },
   {
-    "date": "2026-02-22",
-    "title": "ILLUSTAR DJ CONNECT with ゆんゆん電波シンドローム",
-    "venue": "KINTEX",
-    "time": "16:20",
-    "url": "https://www.eventernote.com/events/464183"
-  },
-  {
     "date": "2026-01-31",
     "title": "久保田未夢 わんわんおーこく 2026誕 姫様と海路日和 1部",
     "venue": "!_静岡県内某所",
@@ -264,13 +250,6 @@
     "venue": "KINTEX",
     "time": "09:30",
     "url": "https://www.eventernote.com/events/435492"
-  },
-  {
-    "date": "2025-12-06",
-    "title": "Anime X Game Festival 2025 DAY2 BLUE STAGE 『DJ Kazu』",
-    "venue": "KINTEX",
-    "time": "16:45",
-    "url": "https://www.eventernote.com/events/448884"
   },
   {
     "date": "2025-12-06",
@@ -371,13 +350,6 @@
     "url": "https://www.eventernote.com/events/428453"
   },
   {
-    "date": "2025-09-25",
-    "title": "MUSE in Yokohama",
-    "venue": "Kアリーナ横浜",
-    "time": "19:00",
-    "url": "https://www.eventernote.com/events/434010"
-  },
-  {
     "date": "2025-08-17",
     "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 LIVE＆FAN MEETING TOUR ニジガク校外学習～歌おう♪踊ろう♪語ろう♪～ 愛知公演 DAY.2 ＜夜公演＞",
     "venue": "Niterra日本特殊陶業市民会館 フォレストホール(名古屋市民会館 大ホール)",
@@ -397,6 +369,13 @@
     "venue": "Niterra日本特殊陶業市民会館 フォレストホール(名古屋市民会館 大ホール)",
     "time": "18:00",
     "url": "https://www.eventernote.com/events/397470"
+  },
+  {
+    "date": "2025-09-25",
+    "title": "MUSE in Yokohama",
+    "venue": "Kアリーナ横浜",
+    "time": "19:00",
+    "url": "https://www.eventernote.com/events/434010"
   },
   {
     "date": "2025-07-12",
@@ -509,6 +488,13 @@
     "venue": "KINTEX",
     "time": "15:00",
     "url": "https://www.eventernote.com/events/412590"
+  },
+  {
+    "date": "2025-02-09",
+    "title": "PROJECT iM@S 「vα-liv」 Special Stage in ILLUSTAR",
+    "venue": "KINTEX",
+    "time": "14:30",
+    "url": "https://www.eventernote.com/events/413853"
   },
   {
     "date": "2025-01-26",
@@ -791,32 +777,18 @@
     "url": "https://www.eventernote.com/events/363190"
   },
   {
+    "date": "2023-12-02",
+    "title": "AGF KOREA 2023 day1",
+    "venue": "KINTEX",
+    "time": "10:00",
+    "url": "https://www.eventernote.com/events/346187"
+  },
+  {
     "date": "2023-11-12",
     "title": "Liyuu Fanmeeting in Seoul 2023 「안녕 Seoul！」1部",
     "venue": "White Wave Art center (White Hall)",
     "time": "14:30",
     "url": "https://www.eventernote.com/events/357149"
-  },
-  {
-    "date": "2023-10-08",
-    "title": "Pileアジアツアー2023 韓国公演 2日目 1部",
-    "venue": "ALIVE HALL",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/349687"
-  },
-  {
-    "date": "2023-10-07",
-    "title": "Pileアジアツアー2023 韓国公演 1日目 1部",
-    "venue": "ALIVE HALL",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/349686"
-  },
-  {
-    "date": "2023-10-07",
-    "title": "Pileアジアツアー2023 韓国公演 1日目 2部",
-    "venue": "ALIVE HALL",
-    "time": "18:00",
-    "url": "https://www.eventernote.com/events/352386"
   },
   {
     "date": "2023-10-07",
@@ -925,13 +897,6 @@
   },
   {
     "date": "2022-12-03",
-    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
-    "venue": "KINTEX",
-    "time": "14:00",
-    "url": "https://www.eventernote.com/events/324941"
-  },
-  {
-    "date": "2022-12-03",
     "title": "AGF KOREA 2022 「ラブライブ！虹ヶ咲学園スクールアイドル同好会」ステージ",
     "venue": "KINTEX",
     "time": "12:45",
@@ -943,5 +908,12 @@
     "venue": "中央大学 多摩キャンパス",
     "time": "13:00",
     "url": "https://www.eventernote.com/events/319069"
+  },
+  {
+    "date": "2022-12-03",
+    "title": "AGF KOREA 2022『鬼滅の刃』ステージ",
+    "venue": "KINTEX",
+    "time": "14:00",
+    "url": "https://www.eventernote.com/events/324941"
   }
 ]
